@@ -4,6 +4,12 @@ on:
   release:
     types: [created]
 
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  statuses: write
+
 jobs:
   build:
     runs-on: windows-latest
